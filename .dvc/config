@@ -1,0 +1,4 @@
+[core]
+    remote = default_data
+['remote "default_data"']
+    url = D:\NEW_PROJECTS\dvc-demo\raw_data
